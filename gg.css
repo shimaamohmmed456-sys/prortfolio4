@@ -1,0 +1,18 @@
+table{
+    width: 80;
+    border-collapse: collapse;
+}
+th,td{
+    border: 1px solid black;
+    padding: 12px;
+    text-align: center;
+}
+th{
+    background-color: rgb(255, 77, 0);
+    color: rgb(24, 232, 232);
+}
+tr:nth-child(even) {
+    background-color: blue;
+    
+
+}
